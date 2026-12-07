@@ -25,7 +25,7 @@ class MainActivity : Activity() {
     private val requestCode = 501
     private val siteLatitude = 22.3702072
     private val siteLongitude = 57.5114727
-    private val radiusMeters = 100f
+    private val radiusMeters = 500f
     private val geofenceId = "ADAM_SHARED_SITE"
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -41,7 +41,7 @@ class MainActivity : Activity() {
             textSize = 23f
         })
         layout.addView(TextView(this).apply {
-            text = "\nسيتم إرسال ترحيب عند دخول نطاق 100 متر من الموقع المشترك. لن يصلك تنبيه عند الخروج."
+            text = "\nسيتم إرسال ترحيب عند دخول نطاق 500 متر من الموقع المشترك. لن يصلك تنبيه عند الخروج."
             textSize = 16f
         })
         layout.addView(Button(this).apply {
